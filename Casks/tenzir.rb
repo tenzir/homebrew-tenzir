@@ -1,8 +1,8 @@
 cask "tenzir" do
   arch arm: "arm64"
 
-  version "6.23.2"
-  sha256 "92ce6e0a7e411d61425c4f4608a921b09738a0593c35f42350ac36286f7ef4f0"
+  version "6.23.3"
+  sha256 "c2368652effeac6dfd494ce1fe70fde4c13db6dbfa86fa0e1201903e980fcd79"
 
   url "https://github.com/tenzir/tenzir/releases/download/v#{version}/tenzir-#{version}-#{arch}-darwin-static.pkg"
   name "Tenzir"
